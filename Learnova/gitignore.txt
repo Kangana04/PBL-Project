@@ -1,0 +1,39 @@
+# -- Python ----------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -- Virtual environment ---------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# -- Environment / secrets -------------------------------------
+.env
+*.env
+
+# -- Database --------------------------------------------------
+database/*.db
+database/*.sqlite
+
+# -- Streamlit -------------------------------------------------
+.streamlit/secrets.toml
+
+# -- IDE / Editor ----------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -- Logs ------------------------------------------------------
+*.log
+logs/

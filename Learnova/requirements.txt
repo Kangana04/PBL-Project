@@ -1,0 +1,11 @@
+# ── Core ──────────────────────────────────────────────────────
+streamlit>=1.32.0
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.19.0
+python-dotenv>=1.0.0
+
+# ── Optional AI API integrations ──────────────────────────────
+# Uncomment the one you use:
+openai>=1.14.0        # for OpenAI GPT-3.5 / GPT-4
+groq>=0.5.0           # for Groq (LLaMA3) – free tier available
